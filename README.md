@@ -43,12 +43,6 @@ Currently, I am:
 ### Clinical Decision Support System Prototype
 AI-powered clinical tool that processes patient summaries and provides structured medical differentials, ICD-10 codes, urgency levels, and next steps.
 
-### Biomedical RAG
-Retrieval-augmented generation system exploring applications of AI for biomedical information retrieval.
-
-### Real-Time Collaborative Notes App
-Full-stack collaborative application featuring authentication, WebSockets, caching, and PostgreSQL search.
-
 ## Connect
 
 📫 Email: kushagradhall@gmail.com
