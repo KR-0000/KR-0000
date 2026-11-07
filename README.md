@@ -21,9 +21,9 @@ I am a Computer Science and Data Science student at Rutgers University Honors Co
 I enjoy building software systems that solve practical problems, with experience developing backend services, full-stack applications, and AI-powered tools. Through undergraduate research, industry programs, and personal projects, I have worked with modern software development practices including APIs, databases, cloud deployment, and machine learning applications.
 
 Currently, I am:
-- Conducting undergraduate research exploring noise-robust training techniques for deep learning models
+- Conducting undergraduate research in two labs. 
 - Participating in the Break Through Tech AI Program
-- Building projects involving backend engineering, AI applications, and healthcare technology
+- Building projects involving AI applications, machine learning, and healthcare technology
 
 ## Technical Interests
 
@@ -43,9 +43,14 @@ Currently, I am:
 ### Clinical Decision Support System Prototype
 AI-powered clinical tool that processes patient summaries and provides structured medical differentials, ICD-10 codes, urgency levels, and next steps.
 
-## Connect
+### VirtuSP -- Hackathon Project
+Virtual standardized AI-patient simulator for healthcare education. Faculty author and review fake patient profiles; students interview a patient; the simulator progressively discloses chart records, documents findings, and receives evidence-linked feedback using the supplied seven-domain rubric.
 
-📫 Email: kushagradhall@gmail.com
+### Medical NLP Benchmarking Engine
+A tool that reads a transcribed clinical note and predicts which medical specialty it belongs to (Cardiology, Radiology, Orthopedics, and 16 others), returning a confidence level and the next two most likely alternatives.
+
+
+## Connect
 
 🔗 LinkedIn: [linkedin.com/in/kushagra-dhall](https://www.linkedin.com/in/kushagra-dhall)
 
