@@ -40,7 +40,7 @@ Currently, I am:
 
 ## Featured Projects
 
-###[Clinical Decision Support](https://clinical-decision-support-system-1cqq.onrender.com/)
+### [Clinical Decision Support](https://clinical-decision-support-system-1cqq.onrender.com/)
 AI-powered clinical tool that processes patient summaries and provides structured medical differentials, ICD-10 codes, urgency levels, and next steps.
 
 ### VirtuSP -- Hackathon Project
