@@ -68,6 +68,16 @@ Backend Software Engineering | AI Engineering | Machine Learning | Healthcare Te
 
 ## Featured Projects
 
+### [Camera-Based Blood Pressure Predictor](https://camera-based-blood-pressure-predictor.onrender.com/)
+
+Website that reads a pulse from a fingertip or face through a camera, then uses neural networks to predict blood pressure when the signal is clear enough. An educational prototype, not for medical use.
+
+- Runs entirely in the browser, so the video never leaves the device.
+- Two PyTorch networks (74,000 parameters in total) with an average error of 11.35 / 5.80 mmHg on validation recordings from hospital finger sensors.
+- Includes real pulse recordings to try without a camera.
+
+**Stack:** TypeScript, React, Python, PyTorch, ONNX Runtime Web, MediaPipe
+
 ### [Clinical Decision Support System](https://clinical-decision-support-system-1cqq.onrender.com/)
 
 AI-powered clinical decision support system that processes patient summaries and provides structured medical differentials, ICD-10 codes, urgency levels, and next steps.
